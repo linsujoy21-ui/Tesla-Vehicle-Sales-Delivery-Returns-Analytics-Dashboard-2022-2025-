@@ -1,4 +1,4 @@
-esla Vehicle Sales, Delivery & Returns Dashboard (2022–2025)
+Tesla Vehicle Sales, Delivery & Returns Dashboard (2022–2025)
 
 Project Overview
 
